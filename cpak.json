@@ -3,7 +3,7 @@
   "manifest_version": "3.0",
   "name": "Codex",
   "description": "OpenAI's coding agent for the terminal.",
-  "version": "0.172.0",
+  "version": "0.173.0",
   "image": "ghcr.io/containerpak/codex@sha256:13cdebdd30944f54ab492a60f4c15fb8076350e98ad7a9065065f0464126e078",
   "binaries": [
     "/usr/bin/codex"
