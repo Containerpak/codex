@@ -1,9 +1,9 @@
 FROM ghcr.io/containerpak/base:main
 
 ARG TARGETARCH
-ARG CODEX_TAG=rust-v0.175.0
-ARG CODEX_SHA256_AMD64=9ed2110b4f0a2792faa7ee5a6bec2c56c14204470affbdef0f03c4c184299c42
-ARG CODEX_SHA256_ARM64=c0a23098ae235cb4336e04fe86a19dc0ffc81bcbcc07f7c1cc5e39dc88e11bad
+ARG CODEX_TAG=rust-v0.176.0
+ARG CODEX_SHA256_AMD64=1b06310cd3f15afcd6274b7a2db0a09aabf9882f17c663f4d665a8ea85c9ac77
+ARG CODEX_SHA256_ARM64=4ac96a526c2335f4ff1a01aeaf436da0aba90d61f31d5851b279d7f13859a650
 
 RUN apt-get update && \
     apt-get install -y --no-install-recommends ca-certificates curl && \
