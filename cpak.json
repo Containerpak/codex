@@ -4,7 +4,7 @@
   "name": "Codex",
   "description": "OpenAI's coding agent for the terminal.",
   "version": "0.180.0",
-  "image": "ghcr.io/containerpak/codex@sha256:a84d8c614945e68c2c0bc7eb279460683ff05af86d152c4052f2737bbb3ebfed",
+  "image": "ghcr.io/containerpak/codex@sha256:07511a4ce0f4ce566d8a33face00cefb0c62d1564418cef7b21c369820927aa8",
   "binaries": [
     "/usr/bin/codex"
   ],
